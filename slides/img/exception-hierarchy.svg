@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="420" fill="white"/>
+<rect x="422.6" y="10" width="154.8" height="38" rx="8" fill="#f1f3f5" stroke="#4a5568" stroke-width="2"/>
+<text x="500.0" y="34.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">BaseException</text>
+<rect x="103.4" y="85" width="193.2" height="38" rx="8" fill="#f1f3f5" stroke="#4a5568" stroke-width="2"/>
+<text x="200.0" y="109.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">KeyboardInterrupt</text>
+<rect x="561.8" y="85" width="116.39999999999999" height="38" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="620.0" y="109.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">Exception</text>
+<path d="M 500 48 L 500 66.5 L 200 66.5 L 200 85" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<path d="M 500 48 L 500 66.5 L 620 66.5 L 620 85" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<rect x="27.0" y="175" width="126.0" height="38" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="90.0" y="199.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">ValueError</text>
+<path d="M 620 123 L 620 149.0 L 90 149.0 L 90 175" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<rect x="191.8" y="175" width="116.39999999999999" height="38" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="250.0" y="199.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">TypeError</text>
+<path d="M 620 123 L 620 149.0 L 250 149.0 L 250 175" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<rect x="352.2" y="175" width="135.6" height="38" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="420.0" y="199.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">LookupError</text>
+<path d="M 620 123 L 620 149.0 L 420 149.0 L 420 175" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<rect x="543.0" y="175" width="174.0" height="38" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="630.0" y="199.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">ArithmeticError</text>
+<path d="M 620 123 L 620 149.0 L 630 149.0 L 630 175" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<rect x="811.4" y="175" width="97.2" height="38" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="860.0" y="199.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">OSError</text>
+<path d="M 620 123 L 620 149.0 L 860 149.0 L 860 175" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<rect x="286.6" y="270" width="106.8" height="38" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="340.0" y="294.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">KeyError</text>
+<rect x="437.0" y="270" width="126.0" height="38" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="500.0" y="294.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">IndexError</text>
+<rect x="553.4" y="330" width="193.2" height="38" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="650.0" y="354.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">ZeroDivisionError</text>
+<rect x="773.4" y="270" width="193.2" height="38" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="870.0" y="294.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">FileNotFoundError</text>
+<rect x="783.0" y="330" width="174.0" height="38" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="870.0" y="354.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">PermissionError</text>
+<path d="M 420 213 L 420 241.5 L 340 241.5 L 340 270" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<path d="M 420 213 L 420 241.5 L 500 241.5 L 500 270" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<path d="M 630 213 L 630 271.5 L 650 271.5 L 650 330" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<line x1="860" y1="213" x2="860" y2="268" stroke="#4a5568" stroke-width="1.5"/>
+<path d="M 860 308 L 860 330" stroke="#4a5568" stroke-width="1.5" fill="none"/>
+<text x="20" y="300" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="17" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">except LookupError:</text>
+<text x="20" y="325" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">catches KeyError AND IndexError</text>
+<text x="20" y="400" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="bold" xml:space="preserve">Catch the most specific exception you can.</text>
+</svg>

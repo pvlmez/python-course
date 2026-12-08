@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="430" fill="white"/>
+<rect x="400" y="15" width="200" height="44" rx="8" fill="#f1f3f5" stroke="#4a5568" stroke-width="2"/>
+<text x="500.0" y="43.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">free = 8</text>
+<line x1="500" y1="59" x2="500" y2="85" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<polygon points="500,85.0 630.0,125 500,165.0 370.0,125" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="500" y="131.65" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">free &lt; 10 ?</text>
+<line x1="630" y1="125" x2="735" y2="125" stroke="#2f855a" stroke-width="2" marker-end="url(#a-2f855a)"/>
+<text x="680" y="115" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#2f855a" font-weight="normal" xml:space="preserve">True</text>
+<rect x="740" y="103" width="200" height="44" rx="8" fill="#fde4e4" stroke="#c53030" stroke-width="2"/>
+<text x="840.0" y="130.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">status = "CRITICAL"</text>
+<line x1="500" y1="165" x2="500" y2="205" stroke="#c53030" stroke-width="2" marker-end="url(#a-c53030)"/>
+<text x="520" y="192" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#c53030" font-weight="normal" xml:space="preserve">False</text>
+<polygon points="500,205.0 630.0,245 500,285.0 370.0,245" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="500" y="251.65" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">free &lt; 25 ?</text>
+<line x1="630" y1="245" x2="735" y2="245" stroke="#2f855a" stroke-width="2" marker-end="url(#a-2f855a)"/>
+<text x="680" y="235" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#2f855a" font-weight="normal" xml:space="preserve">True</text>
+<rect x="740" y="223" width="200" height="44" rx="8" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="840.0" y="250.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">status = "WARNING"</text>
+<line x1="500" y1="285" x2="500" y2="315" stroke="#c53030" stroke-width="2" marker-end="url(#a-c53030)"/>
+<text x="520" y="305" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#c53030" font-weight="normal" xml:space="preserve">False</text>
+<rect x="400" y="318" width="200" height="44" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="500.0" y="345.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">status = "OK"</text>
+<path d="M 940 125 L 975 125 L 975 400 L 505 400" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#a-4a5568)"/>
+<path d="M 940 245 L 975 245" stroke="#4a5568" stroke-width="2" fill="none"/>
+<line x1="500" y1="362" x2="500" y2="395" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<text x="500" y="422" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">continue after the if block</text>
+<text x="40" y="110.0" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">if free &lt; 10:</text>
+<text x="40" y="134.3" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">    status = "CRITICAL"</text>
+<text x="40" y="158.6" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">elif free &lt; 25:</text>
+<text x="40" y="182.9" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">    status = "WARNING"</text>
+<text x="40" y="207.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">else:</text>
+<text x="40" y="231.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">    status = "OK"</text>
+<text x="40" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">Only ONE branch runs:</text>
+<text x="40" y="325" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">the first whose test is True.</text>
+</svg>

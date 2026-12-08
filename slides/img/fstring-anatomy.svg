@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="470" fill="white"/>
+<text x="300" y="130" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="44" text-anchor="start" fill="#1a202c" font-weight="bold" xml:space="preserve">f"{free:&gt;10,.2f} GB"</text>
+<line x1="302.0" y1="90" x2="324.4" y2="90" stroke="#4a5568" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.2" y1="58" x2="313.2" y2="86" stroke="#4a5568" stroke-width="1.5"/>
+<text x="313.2" y="50" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#4a5568" font-weight="bold" xml:space="preserve">f prefix</text>
+<line x1="381.2" y1="90" x2="482.79999999999995" y2="90" stroke="#2b6cb0" stroke-width="4" stroke-linecap="round"/>
+<line x1="432.0" y1="58" x2="432.0" y2="86" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="432.0" y="50" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="bold" xml:space="preserve">the value</text>
+<line x1="671.5999999999999" y1="144" x2="694.0" y2="144" stroke="#2b6cb0" stroke-width="4" stroke-linecap="round"/>
+<line x1="682.8" y1="146" x2="682.8" y2="180" stroke="#2b6cb0" stroke-width="1.5"/>
+<line x1="682.8" y1="180" x2="696.8" y2="180" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="702.8" y="185" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#2b6cb0" font-weight="bold" xml:space="preserve">f  fixed-point number</text>
+<line x1="618.8" y1="144" x2="667.5999999999999" y2="144" stroke="#c53030" stroke-width="4" stroke-linecap="round"/>
+<line x1="643.1999999999999" y1="146" x2="643.1999999999999" y2="214" stroke="#c53030" stroke-width="1.5"/>
+<line x1="643.1999999999999" y1="214" x2="657.1999999999999" y2="214" stroke="#c53030" stroke-width="1.5"/>
+<text x="663.1999999999999" y="219" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#c53030" font-weight="bold" xml:space="preserve">.2  two decimals</text>
+<line x1="592.4" y1="144" x2="614.8" y2="144" stroke="#2f855a" stroke-width="4" stroke-linecap="round"/>
+<line x1="603.5999999999999" y1="146" x2="603.5999999999999" y2="248" stroke="#2f855a" stroke-width="1.5"/>
+<line x1="603.5999999999999" y1="248" x2="617.5999999999999" y2="248" stroke="#2f855a" stroke-width="1.5"/>
+<text x="623.5999999999999" y="253" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#2f855a" font-weight="bold" xml:space="preserve">,  thousands separator</text>
+<line x1="539.6" y1="144" x2="588.4" y2="144" stroke="#6b46c1" stroke-width="4" stroke-linecap="round"/>
+<line x1="564.0" y1="146" x2="564.0" y2="282" stroke="#6b46c1" stroke-width="1.5"/>
+<line x1="564.0" y1="282" x2="578.0" y2="282" stroke="#6b46c1" stroke-width="1.5"/>
+<text x="584.0" y="287" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#6b46c1" font-weight="bold" xml:space="preserve">10  minimum width</text>
+<line x1="513.2" y1="144" x2="535.6" y2="144" stroke="#c05621" stroke-width="4" stroke-linecap="round"/>
+<line x1="524.4000000000001" y1="146" x2="524.4000000000001" y2="316" stroke="#c05621" stroke-width="1.5"/>
+<line x1="524.4000000000001" y1="316" x2="538.4000000000001" y2="316" stroke="#c05621" stroke-width="1.5"/>
+<text x="544.4000000000001" y="321" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#c05621" font-weight="bold" xml:space="preserve">&gt;  align right  (&lt; left, ^ centre)</text>
+<line x1="486.79999999999995" y1="144" x2="509.2" y2="144" stroke="#718096" stroke-width="4" stroke-linecap="round"/>
+<line x1="498.0" y1="146" x2="498.0" y2="350" stroke="#718096" stroke-width="1.5"/>
+<line x1="498.0" y1="350" x2="512.0" y2="350" stroke="#718096" stroke-width="1.5"/>
+<text x="518.0" y="355" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#718096" font-weight="bold" xml:space="preserve">:  format spec starts</text>
+<text x="500" y="450" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">free = 1234.5   →   "  1,234.50 GB"</text>
+</svg>

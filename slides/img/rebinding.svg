@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="330" fill="white"/>
+<text x="250" y="40" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="24" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">count = 5</text>
+<rect x="80" y="90" width="150" height="56" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="155.0" y="125.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">count</text>
+<rect x="320" y="90" width="110" height="56" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="375.0" y="125.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="24" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">5</text>
+<line x1="230" y1="118" x2="315" y2="118" stroke="#2b6cb0" stroke-width="2" marker-end="url(#a-2b6cb0)"/>
+<text x="750" y="40" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="24" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">count = count + 1</text>
+<rect x="560" y="90" width="150" height="56" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="635.0" y="125.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">count</text>
+<rect x="800" y="60" width="110" height="56" rx="8" fill="#f1f3f5" stroke="#718096" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="855.0" y="95.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="24" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">5</text>
+<rect x="800" y="150" width="110" height="56" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="855.0" y="185.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="24" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">6</text>
+<line x1="710" y1="110" x2="795" y2="90" stroke="#718096" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="710" y1="125" x2="795" y2="175" stroke="#2b6cb0" stroke-width="2" marker-end="url(#a-2b6cb0)"/>
+<text x="855" y="240" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">1. right side first: 5 + 1 = 6</text>
+<text x="855" y="265" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">2. then the name moves to 6</text>
+<line x1="500" y1="20" x2="500" y2="290" stroke="#f1f3f5" stroke-width="2"/>
+<text x="500" y="315" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">= means "make this name refer to that value". It is not "equals".</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="430" fill="white"/>
+<rect x="20" y="30" width="290" height="150" rx="8" fill="#f1f3f5" stroke="#4a5568" stroke-width="2"/>
+<text x="165.0" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#4a5568" font-weight="bold" xml:space="preserve">hello.py  (your code)</text>
+<text x="165.0" y="114.05" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="17" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">name = input("Name? ")</text>
+<text x="165.0" y="137.0" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="17" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">print(f"Hi {name}")</text>
+<line x1="310" y1="105" x2="365" y2="105" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="370" y="30" width="260" height="150" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="500.0" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="bold" xml:space="preserve">python  (the interpreter)</text>
+<text x="500.0" y="101.55" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">reads your file</text>
+<text x="500.0" y="125.85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">runs it line by line,</text>
+<text x="500.0" y="150.15" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">top to bottom</text>
+<line x1="630" y1="105" x2="685" y2="105" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="690" y="30" width="290" height="150" rx="8" fill="#1a202c" stroke="#1a202c" stroke-width="2"/>
+<text x="835.0" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">terminal  (output)</text>
+<text x="835.0" y="113.7" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#e2e8f0" font-weight="normal" xml:space="preserve">Name? Sam</text>
+<text x="835.0" y="138.0" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#e2e8f0" font-weight="normal" xml:space="preserve">Hi Sam</text>
+<text x="500" y="240" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#2b6cb0" font-weight="bold" xml:space="preserve">The REPL: the same interpreter, one line at a time</text>
+<rect x="110" y="270" width="220" height="80" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="220.0" y="303.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">Read</text>
+<text x="220.0" y="328.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">you type 2 + 2</text>
+<rect x="390" y="270" width="220" height="80" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="500.0" y="303.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">Evaluate</text>
+<text x="500.0" y="328.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">Python works it out</text>
+<rect x="670" y="270" width="220" height="80" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="780.0" y="303.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">Print</text>
+<text x="780.0" y="328.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">shows 4</text>
+<line x1="330" y1="310" x2="385" y2="310" stroke="#2f855a" stroke-width="2" marker-end="url(#a-2f855a)"/>
+<line x1="610" y1="310" x2="665" y2="310" stroke="#2f855a" stroke-width="2" marker-end="url(#a-2f855a)"/>
+<path d="M 780 350 C 780 420, 220 420, 220 355" stroke="#2f855a" stroke-width="2" fill="none" marker-end="url(#a-2f855a)"/>
+<text x="500" y="415" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#2f855a" font-weight="normal" xml:space="preserve">Loop: wait for the next line</text>
+</svg>

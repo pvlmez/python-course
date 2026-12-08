@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="300" fill="white"/>
+<text x="500" y="32" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="21" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">sorted(servers, key=lambda s: s["ram_gb"])</text>
+<rect x="40" y="70" width="250" height="46" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="165.0" y="97.55" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">{"hostname": "WEB01", ...}</text>
+<line x1="292" y1="93" x2="395" y2="93" stroke="#6b46c1" stroke-width="2" marker-end="url(#a-6b46c1)"/>
+<rect x="400" y="70" width="80" height="46" rx="8" fill="#ece6fb" stroke="#6b46c1" stroke-width="2"/>
+<text x="440.0" y="99.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">64</text>
+<rect x="40" y="130" width="250" height="46" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="165.0" y="157.55" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">{"hostname": "APP03", ...}</text>
+<line x1="292" y1="153" x2="395" y2="153" stroke="#6b46c1" stroke-width="2" marker-end="url(#a-6b46c1)"/>
+<rect x="400" y="130" width="80" height="46" rx="8" fill="#ece6fb" stroke="#6b46c1" stroke-width="2"/>
+<text x="440.0" y="159.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">8</text>
+<rect x="40" y="190" width="250" height="46" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="165.0" y="217.55" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">{"hostname": "FS04", ...}</text>
+<line x1="292" y1="213" x2="395" y2="213" stroke="#6b46c1" stroke-width="2" marker-end="url(#a-6b46c1)"/>
+<rect x="400" y="190" width="80" height="46" rx="8" fill="#ece6fb" stroke="#6b46c1" stroke-width="2"/>
+<text x="440.0" y="219.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">16</text>
+<text x="345" y="260" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#6b46c1" font-weight="normal" xml:space="preserve">key function picks</text>
+<text x="345" y="280" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#6b46c1" font-weight="normal" xml:space="preserve">what to compare</text>
+<line x1="490" y1="140" x2="560" y2="140" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="570" y="70" width="250" height="46" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="695.0" y="97.55" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">{"hostname": "APP03", ...}</text>
+<text x="840" y="99" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">ram_gb 8</text>
+<rect x="570" y="130" width="250" height="46" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="695.0" y="157.55" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">{"hostname": "FS04", ...}</text>
+<text x="840" y="159" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">ram_gb 16</text>
+<rect x="570" y="190" width="250" height="46" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="695.0" y="217.55" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">{"hostname": "WEB01", ...}</text>
+<text x="840" y="219" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">ram_gb 64</text>
+</svg>

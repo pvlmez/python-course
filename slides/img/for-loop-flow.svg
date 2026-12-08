@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="420" fill="white"/>
+<text x="30" y="70.0" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">for srv in servers:</text>
+<text x="30" y="95.65" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">    if srv == "SKIP":</text>
+<text x="30" y="121.30000000000001" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">        continue</text>
+<text x="30" y="146.95" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">    if srv == "STOP":</text>
+<text x="30" y="172.60000000000002" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">        break</text>
+<text x="30" y="198.25" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">    print(srv)</text>
+<text x="30" y="223.9" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="19" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">print("done")</text>
+<polygon points="640,28.0 790.0,70 640,112.0 490.0,70" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="640" y="76.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">another item?</text>
+<line x1="640" y1="112" x2="640" y2="150" stroke="#2f855a" stroke-width="2" marker-end="url(#a-2f855a)"/>
+<text x="655" y="138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#2f855a" font-weight="normal" xml:space="preserve">yes</text>
+<rect x="530" y="150" width="220" height="50" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="640.0" y="180.85" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">srv = next item</text>
+<line x1="640" y1="200" x2="640" y2="230" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="530" y="230" width="220" height="60" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="640.0" y="254.05" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">loop body</text>
+<text x="640.0" y="277.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">(indented code)</text>
+<path d="M 530 260 L 440 260 L 440 70 L 485 70" stroke="#2b6cb0" stroke-width="2" fill="none" marker-end="url(#a-2b6cb0)"/>
+<text x="430" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="end" fill="#2b6cb0" font-weight="normal" xml:space="preserve">back to the top</text>
+<text x="430" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="end" fill="#6b46c1" font-weight="bold" xml:space="preserve">(continue jumps here)</text>
+<path d="M 750 270 L 860 270 L 860 365 L 755 365" stroke="#c53030" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#a-c53030)"/>
+<text x="868" y="315" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#c53030" font-weight="bold" xml:space="preserve">break</text>
+<text x="868" y="335" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="start" fill="#c53030" font-weight="normal" xml:space="preserve">leave the loop</text>
+<path d="M 790 70 L 960 70 L 960 385 L 755 385" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#a-4a5568)"/>
+<text x="968" y="110" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">no</text>
+<rect x="530" y="345" width="220" height="55" rx="8" fill="#f1f3f5" stroke="#4a5568" stroke-width="2"/>
+<text x="640.0" y="378.35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">after the loop</text>
+</svg>

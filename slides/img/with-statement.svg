@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="300" fill="white"/>
+<text x="500" y="30" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="21" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">with open(path, encoding="utf-8") as f:</text>
+<text x="20" y="105" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#4a5568" font-weight="bold" xml:space="preserve">normal run</text>
+<rect x="200" y="70" width="180" height="60" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="290.0" y="105.85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">file opened</text>
+<line x1="380" y1="100" x2="425" y2="100" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="430" y="70" width="200" height="60" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="530.0" y="105.85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">block runs</text>
+<line x1="630" y1="100" x2="675" y2="100" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="680" y="70" width="160" height="60" rx="8" fill="#ece6fb" stroke="#6b46c1" stroke-width="2"/>
+<text x="760.0" y="105.85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">file closed</text>
+<text x="20" y="215" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="start" fill="#4a5568" font-weight="bold" xml:space="preserve">an error happens</text>
+<rect x="200" y="180" width="180" height="60" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="290.0" y="215.85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">file opened</text>
+<line x1="380" y1="210" x2="425" y2="210" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="430" y="180" width="200" height="60" rx="8" fill="#fde4e4" stroke="#c53030" stroke-width="2"/>
+<text x="530.0" y="215.85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">block fails ✗</text>
+<line x1="630" y1="210" x2="675" y2="210" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="680" y="180" width="160" height="60" rx="8" fill="#ece6fb" stroke="#6b46c1" stroke-width="2"/>
+<text x="760.0" y="215.85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">file closed</text>
+<line x1="840" y1="210" x2="885" y2="210" stroke="#c53030" stroke-width="2" marker-end="url(#a-c53030)"/>
+<text x="940" y="205.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#c53030" font-weight="normal" xml:space="preserve">error</text>
+<text x="940" y="225.25" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#c53030" font-weight="normal" xml:space="preserve">continues</text>
+<text x="500" y="290" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">The file is always closed, even when something goes wrong.</text>
+</svg>

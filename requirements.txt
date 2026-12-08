@@ -1,0 +1,2 @@
+# Third-party packages used in the course (everything else is in the standard library)
+openpyxl>=3.1

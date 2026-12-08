@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="360" fill="white"/>
+<text x="150" y="35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#2b6cb0" font-weight="bold" xml:space="preserve">Names</text>
+<text x="700" y="35" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#2f855a" font-weight="bold" xml:space="preserve">Objects (values)</text>
+<rect x="60" y="60" width="180" height="52" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="150.0" y="93.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">hostname</text>
+<rect x="560" y="60" width="280" height="52" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="700.0" y="93.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"PROD-WEB01"</text>
+<text x="870" y="93" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="start" fill="#718096" font-weight="normal" xml:space="preserve">type: str</text>
+<line x1="240" y1="86" x2="555" y2="86" stroke="#2b6cb0" stroke-width="2" marker-end="url(#a-2b6cb0)"/>
+<rect x="60" y="132" width="180" height="52" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="150.0" y="165.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">port</text>
+<rect x="560" y="132" width="280" height="52" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="700.0" y="165.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">443</text>
+<text x="870" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="start" fill="#718096" font-weight="normal" xml:space="preserve">type: int</text>
+<line x1="240" y1="158" x2="555" y2="158" stroke="#2b6cb0" stroke-width="2" marker-end="url(#a-2b6cb0)"/>
+<rect x="60" y="204" width="180" height="52" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="150.0" y="237.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">load</text>
+<rect x="560" y="204" width="280" height="52" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="700.0" y="237.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">0.75</text>
+<text x="870" y="237" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="start" fill="#718096" font-weight="normal" xml:space="preserve">type: float</text>
+<line x1="240" y1="230" x2="555" y2="230" stroke="#2b6cb0" stroke-width="2" marker-end="url(#a-2b6cb0)"/>
+<rect x="60" y="276" width="180" height="52" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="150.0" y="309.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">is_up</text>
+<rect x="560" y="276" width="280" height="52" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="700.0" y="309.15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">True</text>
+<text x="870" y="309" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="start" fill="#718096" font-weight="normal" xml:space="preserve">type: bool</text>
+<line x1="240" y1="302" x2="555" y2="302" stroke="#2b6cb0" stroke-width="2" marker-end="url(#a-2b6cb0)"/>
+<text x="400" y="345" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">A variable is a name that refers to an object. The object knows its own type.</text>
+</svg>

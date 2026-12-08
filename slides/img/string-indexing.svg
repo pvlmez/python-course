@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="330" fill="white"/>
+<text x="500" y="32" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="24" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">host = "PROD-WEB01"</text>
+<text x="85" y="90" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="end" fill="#2b6cb0" font-weight="normal" xml:space="preserve">index</text>
+<text x="85" y="205" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="end" fill="#c05621" font-weight="normal" xml:space="preserve">negative</text>
+<rect x="100" y="110" width="80" height="64" rx="0" fill="#e3f4e9" stroke="#4a5568" stroke-width="2"/>
+<text x="140.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">P</text>
+<text x="140.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">0</text>
+<text x="140.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-10</text>
+<rect x="180" y="110" width="80" height="64" rx="0" fill="#e3f4e9" stroke="#4a5568" stroke-width="2"/>
+<text x="220.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">R</text>
+<text x="220.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">1</text>
+<text x="220.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-9</text>
+<rect x="260" y="110" width="80" height="64" rx="0" fill="#e3f4e9" stroke="#4a5568" stroke-width="2"/>
+<text x="300.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">O</text>
+<text x="300.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">2</text>
+<text x="300.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-8</text>
+<rect x="340" y="110" width="80" height="64" rx="0" fill="#e3f4e9" stroke="#4a5568" stroke-width="2"/>
+<text x="380.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">D</text>
+<text x="380.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">3</text>
+<text x="380.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-7</text>
+<rect x="420" y="110" width="80" height="64" rx="0" fill="white" stroke="#4a5568" stroke-width="2"/>
+<text x="460.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">-</text>
+<text x="460.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">4</text>
+<text x="460.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-6</text>
+<rect x="500" y="110" width="80" height="64" rx="0" fill="#ece6fb" stroke="#4a5568" stroke-width="2"/>
+<text x="540.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">W</text>
+<text x="540.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">5</text>
+<text x="540.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-5</text>
+<rect x="580" y="110" width="80" height="64" rx="0" fill="#ece6fb" stroke="#4a5568" stroke-width="2"/>
+<text x="620.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">E</text>
+<text x="620.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">6</text>
+<text x="620.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-4</text>
+<rect x="660" y="110" width="80" height="64" rx="0" fill="#ece6fb" stroke="#4a5568" stroke-width="2"/>
+<text x="700.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">B</text>
+<text x="700.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">7</text>
+<text x="700.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-3</text>
+<rect x="740" y="110" width="80" height="64" rx="0" fill="#ece6fb" stroke="#4a5568" stroke-width="2"/>
+<text x="780.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">0</text>
+<text x="780.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">8</text>
+<text x="780.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-2</text>
+<rect x="820" y="110" width="80" height="64" rx="0" fill="#ece6fb" stroke="#4a5568" stroke-width="2"/>
+<text x="860.0" y="153" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="30" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">1</text>
+<text x="860.0" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#2b6cb0" font-weight="normal" xml:space="preserve">9</text>
+<text x="860.0" y="205" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#c05621" font-weight="normal" xml:space="preserve">-1</text>
+<path d="M 100 230 L 100 245 L 420 245 L 420 230" stroke="#2f855a" stroke-width="3" fill="none"/>
+<text x="260" y="275" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#2f855a" font-weight="normal" xml:space="preserve">host[0:4]  →  "PROD"</text>
+<path d="M 500 230 L 500 245 L 900 245 L 900 230" stroke="#6b46c1" stroke-width="3" fill="none"/>
+<text x="700.0" y="275" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#6b46c1" font-weight="normal" xml:space="preserve">host[5:]  →  "WEB01"</text>
+<text x="500" y="315" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">A slice [start:stop] includes start and stops BEFORE stop.</text>
+</svg>

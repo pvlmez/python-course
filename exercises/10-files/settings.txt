@@ -1,0 +1,11 @@
+# Disk monitor settings
+report_title = Nightly disk report
+warn_pct = 25
+crit_pct=10
+
+send_email = true
+email_to = ops-team@example.com
+# The URL contains "=" too: only split on the first one
+dashboard = https://dash.example.com/view?id=42
+this line is broken
+debug = False

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="360" fill="white"/>
+<text x="500" y="35" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">server = { key: value, ... }</text>
+<text x="250" y="75" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#c05621" font-weight="bold" xml:space="preserve">keys (unique)</text>
+<text x="700" y="75" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#2f855a" font-weight="bold" xml:space="preserve">values (anything)</text>
+<rect x="140" y="90" width="220" height="44" rx="8" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="250.0" y="118.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"hostname"</text>
+<rect x="560" y="90" width="290" height="44" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="705.0" y="118.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"PROD-WEB01"</text>
+<line x1="360" y1="112" x2="555" y2="112" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="140" y="146" width="220" height="44" rx="8" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="250.0" y="174.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"ip"</text>
+<rect x="560" y="146" width="290" height="44" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="705.0" y="174.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"10.30.2.227"</text>
+<line x1="360" y1="168" x2="555" y2="168" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="140" y="202" width="220" height="44" rx="8" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="250.0" y="230.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"ram_gb"</text>
+<rect x="560" y="202" width="290" height="44" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="705.0" y="230.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">64</text>
+<line x1="360" y1="224" x2="555" y2="224" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<rect x="140" y="258" width="220" height="44" rx="8" fill="#fdebd8" stroke="#c05621" stroke-width="2"/>
+<text x="250.0" y="286.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"tags"</text>
+<rect x="560" y="258" width="290" height="44" rx="8" fill="#e3f4e9" stroke="#2f855a" stroke-width="2"/>
+<text x="705.0" y="286.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="20" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">["web", "prod"]</text>
+<line x1="360" y1="280" x2="555" y2="280" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<text x="500" y="345" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">server["ram_gb"]  →  64        lookup by key, not by position</text>
+</svg>

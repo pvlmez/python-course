@@ -1,0 +1,188 @@
+2026-11-04 06:02:32 INFO    [auth] User idubois logged in from 10.10.9.57
+2026-11-04 06:03:27 INFO    [backup] Job finished successfully
+2026-11-04 06:06:04 WARNING [backup] Retrying operation (attempt 2 of 3)
+2026-11-04 06:09:45 INFO    [backup] Job finished successfully
+2026-11-04 06:13:45 WARNING [mail] Response time above threshold (2.4s)
+2026-11-04 06:14:51 INFO    [db] Cache refreshed
+2026-11-04 06:16:43 INFO    [mail] Health check OK
+2026-11-04 06:19:10 INFO    [web] Cache refreshed
+2026-11-04 06:21:53 INFO    [auth] User msmith logged in from 10.10.6.12
+2026-11-04 06:22:47 INFO    [backup] Cache refreshed
+2026-11-04 06:24:38 INFO    [backup] Health check OK
+2026-11-04 06:25:57 INFO    [auth] User mrossi logged in from 10.10.4.147
+2026-11-04 06:29:21 INFO    [backup] Request completed in 120ms
+2026-11-04 06:30:34 INFO    [mail] Request completed in 120ms
+2026-11-04 06:33:53 WARNING [backup] Certificate expires in 14 days
+2026-11-04 06:37:10 INFO    [web] Request completed in 120ms
+2026-11-04 06:39:07 INFO    [auth] User ynowak logged in from 10.10.4.63
+2026-11-04 06:41:42 INFO    [db] Health check OK
+2026-11-04 06:45:15 INFO    [web] Job finished successfully
+2026-11-04 06:47:52 INFO    [mail] Job finished successfully
+2026-11-04 06:51:36 INFO    [mail] Cache refreshed
+2026-11-04 06:55:36 INFO    [auth] User mrossi logged in from 10.10.3.189
+2026-11-04 06:56:44 INFO    [web] Cache refreshed
+2026-11-04 06:58:54 INFO    [web] Cache refreshed
+2026-11-04 06:59:18 INFO    [auth] User bcosta logged in from 10.10.9.201
+2026-11-04 07:03:07 INFO    [db] Request completed in 120ms
+2026-11-04 07:06:19 WARNING [backup] Certificate expires in 14 days
+2026-11-04 07:08:05 INFO    [web] Job finished successfully
+2026-11-04 07:09:36 INFO    [mail] Job finished successfully
+2026-11-04 07:13:29 INFO    [auth] User cnovak logged in from 10.10.2.170
+2026-11-04 07:15:31 INFO    [auth] User gpeeters logged in from 10.10.3.122
+2026-11-04 07:17:25 INFO    [web] Health check OK
+2026-11-04 07:21:13 WARNING [db] Certificate expires in 14 days
+2026-11-04 07:25:09 INFO    [web] Health check OK
+2026-11-04 07:27:03 WARNING [auth] Failed login for user snovak from 203.0.113.99
+2026-11-04 07:28:05 ERROR   [mail] Unhandled exception in request handler
+2026-11-04 07:31:39 WARNING [auth] Failed login for user msmith from 198.51.100.7
+2026-11-04 07:32:06 INFO    [auth] User fbrown logged in from 10.10.6.104
+2026-11-04 07:32:46 INFO    [backup] Health check OK
+2026-11-04 07:33:08 INFO    [mail] Cache refreshed
+2026-11-04 07:34:42 INFO    [web] Cache refreshed
+2026-11-04 07:38:27 INFO    [web] Cache refreshed
+2026-11-04 07:40:01 INFO    [backup] Request completed in 120ms
+2026-11-04 07:41:09 INFO    [mail] Request completed in 120ms
+2026-11-04 07:44:51 INFO    [db] Cache refreshed
+2026-11-04 07:46:11 INFO    [auth] User gsilva logged in from 10.10.4.136
+2026-11-04 07:47:17 INFO    [backup] Request completed in 120ms
+2026-11-04 07:48:54 INFO    [db] Cache refreshed
+2026-11-04 07:50:32 INFO    [mail] Request completed in 120ms
+2026-11-04 07:50:41 INFO    [mail] Request completed in 120ms
+2026-11-04 07:54:08 INFO    [backup] Cache refreshed
+2026-11-04 07:56:01 INFO    [backup] Job finished successfully
+2026-11-04 07:56:27 INFO    [db] Health check OK
+2026-11-04 07:58:49 INFO    [db] Health check OK
+2026-11-04 07:59:08 INFO    [web] Request completed in 120ms
+2026-11-04 08:00:32 WARNING [web] Response time above threshold (2.4s)
+2026-11-04 08:01:18 INFO    [backup] Job finished successfully
+2026-11-04 08:02:05 INFO    [db] Request completed in 120ms
+2026-11-04 08:03:35 INFO    [backup] Request completed in 120ms
+2026-11-04 08:05:47 INFO    [backup] Health check OK
+2026-11-04 08:07:26 INFO    [web] Request completed in 120ms
+2026-11-04 08:08:29 INFO    [mail] Health check OK
+2026-11-04 08:08:45 INFO    [backup] Request completed in 120ms
+2026-11-04 08:11:11 INFO    [backup] Job finished successfully
+2026-11-04 08:12:25 INFO    [auth] User cbrown logged in from 10.10.6.40
+2026-11-04 08:16:20 INFO    [auth] User lnovak logged in from 10.10.4.215
+2026-11-04 08:16:36 INFO    [backup] Job finished successfully
+2026-11-04 08:18:04 INFO    [auth] User jmuller logged in from 10.10.8.12
+2026-11-04 08:19:23 INFO    [mail] Cache refreshed
+2026-11-04 08:21:02 INFO    [mail] Health check OK
+2026-11-04 08:21:45 WARNING [auth] Failed login for user bsmith from 203.0.113.99
+2026-11-04 08:25:34 INFO    [auth] User pkhan logged in from 10.10.1.204
+2026-11-04 08:29:16 INFO    [db] Cache refreshed
+2026-11-04 08:31:26 WARNING [auth] Failed login for user bbrown from 203.0.113.99
+2026-11-04 08:33:16 WARNING [db] Response time above threshold (2.4s)
+2026-11-04 08:36:04 INFO    [backup] Health check OK
+2026-11-04 08:37:09 INFO    [db] Job finished successfully
+2026-11-04 08:38:35 INFO    [backup] Health check OK
+2026-11-04 08:41:59 INFO    [mail] Cache refreshed
+2026-11-04 08:43:24 INFO    [backup] Health check OK
+2026-11-04 08:45:24 WARNING [db] Response time above threshold (2.4s)
+2026-11-04 08:48:55 INFO    [db] Job finished successfully
+2026-11-04 08:49:37 INFO    [auth] User snovak logged in from 10.10.4.101
+2026-11-04 08:49:54 INFO    [db] Cache refreshed
+2026-11-04 08:52:21 WARNING [mail] Response time above threshold (2.4s)
+2026-11-04 08:52:57 WARNING [auth] Failed login for user gmuller from 203.0.113.99
+2026-11-04 08:55:43 INFO    [auth] User egarcia logged in from 10.10.5.244
+2026-11-04 08:55:53 WARNING [auth] Failed login for user hpeeters from 10.10.8.217
+2026-11-04 08:59:30 ERROR   [db] Backup job failed: target not reachable
+2026-11-04 09:03:05 INFO    [backup] Health check OK
+2026-11-04 09:04:40 INFO    [web] Health check OK
+2026-11-04 09:04:53 INFO    [mail] Cache refreshed
+2026-11-04 09:08:43 INFO    [mail] Health check OK
+2026-11-04 09:10:35 INFO    [web] Request completed in 120ms
+2026-11-04 09:12:17 INFO    [db] Job finished successfully
+2026-11-04 09:14:01 INFO    [db] Request completed in 120ms
+2026-11-04 09:17:55 INFO    [db] Health check OK
+2026-11-04 09:18:40 INFO    [auth] User ibrown logged in from 10.10.4.78
+2026-11-04 09:22:07 INFO    [auth] User vlarsen logged in from 10.10.4.157
+2026-11-04 09:25:36 INFO    [backup] Job finished successfully
+2026-11-04 09:29:07 INFO    [db] Health check OK
+2026-11-04 09:31:36 INFO    [web] Cache refreshed
+2026-11-04 09:31:50 WARNING [auth] Failed login for user gmuller from 203.0.113.45
+2026-11-04 09:33:19 INFO    [mail] Job finished successfully
+2026-11-04 09:33:39 WARNING [auth] Failed login for user bbrown from 198.51.100.7
+2026-11-04 09:34:02 WARNING [db] Retrying operation (attempt 2 of 3)
+2026-11-04 09:35:29 INFO    [web] Cache refreshed
+2026-11-04 09:38:20 INFO    [db] Job finished successfully
+2026-11-04 09:39:22 INFO    [mail] Job finished successfully
+2026-11-04 09:39:59 INFO    [web] Cache refreshed
+2026-11-04 09:43:41 INFO    [mail] Health check OK
+2026-11-04 09:46:29 INFO    [mail] Request completed in 120ms
+2026-11-04 09:47:34 INFO    [db] Request completed in 120ms
+2026-11-04 09:51:09 INFO    [db] Request completed in 120ms
+2026-11-04 09:52:43 ERROR   [db] Backup job failed: target not reachable
+2026-11-04 09:54:40 INFO    [backup] Job finished successfully
+2026-11-04 09:57:04 INFO    [backup] Health check OK
+2026-11-04 09:57:50 ERROR   [backup] Unhandled exception in request handler
+2026-11-04 09:58:21 INFO    [auth] User pkhan logged in from 10.10.3.237
+2026-11-04 10:01:33 INFO    [auth] User jmuller logged in from 10.10.2.96
+2026-11-04 10:04:15 INFO    [backup] Health check OK
+2026-11-04 10:06:55 INFO    [backup] Health check OK
+2026-11-04 10:08:44 INFO    [mail] Job finished successfully
+2026-11-04 10:09:49 INFO    [auth] User gmuller logged in from 10.10.7.156
+2026-11-04 10:11:59 INFO    [web] Job finished successfully
+2026-11-04 10:15:34 ERROR   [mail] Disk quota exceeded on /var/data
+2026-11-04 10:18:22 WARNING [db] Retrying operation (attempt 2 of 3)
+2026-11-04 10:20:27 INFO    [backup] Cache refreshed
+2026-11-04 10:21:19 INFO    [db] Request completed in 120ms
+2026-11-04 10:22:31 INFO    [backup] Request completed in 120ms
+2026-11-04 10:23:14 INFO    [auth] User hdubois logged in from 10.10.6.216
+2026-11-04 10:26:32 INFO    [mail] Cache refreshed
+2026-11-04 10:28:54 INFO    [backup] Cache refreshed
+2026-11-04 10:32:50 INFO    [auth] User urossi logged in from 10.10.9.214
+2026-11-04 10:35:33 INFO    [web] Health check OK
+2026-11-04 10:36:32 WARNING [web] Certificate expires in 14 days
+2026-11-04 10:38:28 INFO    [web] Job finished successfully
+2026-11-04 10:42:26 INFO    [auth] User hdubois logged in from 10.10.7.152
+2026-11-04 10:43:54 INFO    [db] Cache refreshed
+2026-11-04 10:44:27 INFO    [backup] Request completed in 120ms
+2026-11-04 10:44:59 INFO    [mail] Job finished successfully
+2026-11-04 10:48:48 INFO    [backup] Cache refreshed
+2026-11-04 10:49:02 INFO    [web] Cache refreshed
+2026-11-04 10:49:16 INFO    [backup] Cache refreshed
+2026-11-04 10:53:16 INFO    [db] Job finished successfully
+2026-11-04 10:54:40 INFO    [db] Request completed in 120ms
+2026-11-04 10:58:27 INFO    [web] Job finished successfully
+2026-11-04 10:59:40 INFO    [backup] Cache refreshed
+2026-11-04 11:02:54 INFO    [backup] Request completed in 120ms
+2026-11-04 11:05:10 INFO    [web] Health check OK
+2026-11-04 11:08:34 INFO    [mail] Health check OK
+2026-11-04 11:12:13 WARNING [auth] Failed login for user ibrown from 203.0.113.45
+2026-11-04 11:13:28 INFO    [db] Request completed in 120ms
+2026-11-04 11:16:27 INFO    [auth] User ibrown logged in from 10.10.6.135
+2026-11-04 11:17:17 INFO    [backup] Job finished successfully
+2026-11-04 11:20:33 WARNING [auth] Failed login for user vnowak from 10.10.1.108
+2026-11-04 11:23:57 INFO    [web] Health check OK
+2026-11-04 11:25:10 INFO    [backup] Request completed in 120ms
+2026-11-04 11:27:16 INFO    [web] Health check OK
+2026-11-04 11:28:25 INFO    [mail] Job finished successfully
+2026-11-04 11:30:18 INFO    [backup] Cache refreshed
+2026-11-04 11:31:40 WARNING [mail] Certificate expires in 14 days
+2026-11-04 11:34:34 INFO    [db] Cache refreshed
+2026-11-04 11:34:55 INFO    [db] Job finished successfully
+2026-11-04 11:35:48 ERROR   [web] Backup job failed: target not reachable
+2026-11-04 11:38:42 ERROR   [db] Backup job failed: target not reachable
+2026-11-04 11:40:02 INFO    [db] Request completed in 120ms
+2026-11-04 11:42:36 INFO    [mail] Health check OK
+2026-11-04 11:45:36 INFO    [mail] Job finished successfully
+2026-11-04 11:47:50 INFO    [db] Health check OK
+2026-11-04 11:49:10 INFO    [auth] User ngarcia logged in from 10.10.3.199
+2026-11-04 11:52:41 INFO    [mail] Request completed in 120ms
+2026-11-04 11:53:42 INFO    [db] Job finished successfully
+2026-11-04 11:55:22 INFO    [db] Cache refreshed
+2026-11-04 11:55:40 INFO    [mail] Request completed in 120ms
+2026-11-04 11:59:27 ERROR   [backup] Disk quota exceeded on /var/data
+2026-11-04 12:00:07 INFO    [web] Cache refreshed
+2026-11-04 12:00:48 WARNING [db] Retrying operation (attempt 2 of 3)
+2026-11-04 12:03:34 INFO    [web] Health check OK
+2026-11-04 12:06:53 INFO    [web] Request completed in 120ms
+2026-11-04 12:07:31 INFO    [mail] Cache refreshed
+2026-11-04 12:09:14 INFO    [auth] User cnovak logged in from 10.10.9.61
+2026-11-04 12:09:22 ERROR   [db] Connection timed out after 30s
+2026-11-04 12:12:07 WARNING [web] Retrying operation (attempt 2 of 3)
+2026-11-04 12:14:20 INFO    [mail] Job finished successfully
+2026-11-04 12:15:39 INFO    [backup] Cache refreshed
+2026-11-04 12:19:31 INFO    [web] Health check OK
+2026-11-04 12:23:28 INFO    [backup] Health check OK

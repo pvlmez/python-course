@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="300" fill="white"/>
+<text x="500" y="32" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">counts[env] = counts.get(env, 0) + 1</text>
+<rect x="60" y="70" width="120" height="36" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="120.0" y="93.85" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"prod"</text>
+<line x1="185" y1="88" x2="255" y2="88" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<text x="270" y="94" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">{"prod": 1}</text>
+<rect x="60" y="114" width="120" height="36" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="120.0" y="137.85" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"test"</text>
+<line x1="185" y1="132" x2="255" y2="132" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<text x="270" y="138" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">{"prod": 1, "test": 1}</text>
+<rect x="60" y="158" width="120" height="36" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="120.0" y="181.85" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"prod"</text>
+<line x1="185" y1="176" x2="255" y2="176" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<text x="270" y="182" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">{"prod": 2, "test": 1}</text>
+<rect x="60" y="202" width="120" height="36" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="120.0" y="225.85" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"dev"</text>
+<line x1="185" y1="220" x2="255" y2="220" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<text x="270" y="226" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#1a202c" font-weight="normal" xml:space="preserve">{"prod": 2, "test": 1, "dev": 1}</text>
+<rect x="60" y="246" width="120" height="36" rx="8" fill="#e3eefa" stroke="#2b6cb0" stroke-width="2"/>
+<text x="120.0" y="269.85" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">"prod"</text>
+<line x1="185" y1="264" x2="255" y2="264" stroke="#4a5568" stroke-width="2" marker-end="url(#a-4a5568)"/>
+<text x="270" y="270" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#2f855a" font-weight="normal" xml:space="preserve">{"prod": 3, "test": 1, "dev": 1}</text>
+</svg>

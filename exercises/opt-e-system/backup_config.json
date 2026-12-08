@@ -1,0 +1,5 @@
+{
+  "source": "data/logs",
+  "destination": "output/backups",
+  "keep_last": 3
+}

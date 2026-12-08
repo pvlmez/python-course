@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="a-1a202c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a202c"/></marker><marker id="a-2b6cb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker><marker id="a-2f855a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker><marker id="a-4a5568" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker><marker id="a-6b46c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b46c1"/></marker><marker id="a-718096" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#718096"/></marker><marker id="a-c05621" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker><marker id="a-c53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker><marker id="a-ffffff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker></defs>
+<rect width="1000" height="300" fill="white"/>
+<text x="500" y="40" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#1a202c" font-weight="bold" xml:space="preserve">Which part runs first?</text>
+<rect x="60" y="60" width="420" height="26" rx="4" fill="white" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="79" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#c53030" font-weight="bold" xml:space="preserve">( )</text>
+<text x="330" y="79" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">parentheses</text>
+<rect x="60" y="88" width="420" height="26" rx="4" fill="#f1f3f5" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="107" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#c05621" font-weight="bold" xml:space="preserve">**</text>
+<text x="330" y="107" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">power</text>
+<rect x="60" y="116" width="420" height="26" rx="4" fill="white" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="135" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#6b46c1" font-weight="bold" xml:space="preserve">*  /  //  %</text>
+<text x="330" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">multiply, divide</text>
+<rect x="60" y="144" width="420" height="26" rx="4" fill="#f1f3f5" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="163" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#2b6cb0" font-weight="bold" xml:space="preserve">+  -</text>
+<text x="330" y="163" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">add, subtract</text>
+<rect x="60" y="172" width="420" height="26" rx="4" fill="white" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="191" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#2f855a" font-weight="bold" xml:space="preserve">==  !=  &lt;  &lt;=  &gt;  &gt;=</text>
+<text x="330" y="191" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve">comparisons</text>
+<rect x="60" y="200" width="420" height="26" rx="4" fill="#f1f3f5" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="219" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#4a5568" font-weight="bold" xml:space="preserve">not</text>
+<text x="330" y="219" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve"></text>
+<rect x="60" y="228" width="420" height="26" rx="4" fill="white" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="247" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#4a5568" font-weight="bold" xml:space="preserve">and</text>
+<text x="330" y="247" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve"></text>
+<rect x="60" y="256" width="420" height="26" rx="4" fill="#f1f3f5" stroke="#f1f3f5" stroke-width="1"/>
+<text x="80" y="275" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="18" text-anchor="start" fill="#4a5568" font-weight="bold" xml:space="preserve">or</text>
+<text x="330" y="275" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" fill="#4a5568" font-weight="normal" xml:space="preserve"></text>
+<text x="60" y="55" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="end" fill="#718096" font-weight="normal" xml:space="preserve">first</text>
+<text x="60" y="290" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="end" fill="#718096" font-weight="normal" xml:space="preserve">last</text>
+<text x="740" y="110" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="26" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">2 + 3 * 4</text>
+<text x="740" y="150" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">= 2 + 12 = 14</text>
+<text x="740" y="210" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="26" text-anchor="middle" fill="#1a202c" font-weight="normal" xml:space="preserve">(2 + 3) * 4</text>
+<text x="740" y="250" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" text-anchor="middle" fill="#4a5568" font-weight="normal" xml:space="preserve">= 5 * 4 = 20</text>
+</svg>
